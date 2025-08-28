@@ -1,0 +1,19 @@
+.social-links {
+  padding: 20px 30px;
+}
+
+.social-links h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.icons a {
+  font-size: 24px;
+  color: #333;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.icons a:hover {
+  color: #0077b5; /* e.g. LinkedIn blue on hover */
+}
